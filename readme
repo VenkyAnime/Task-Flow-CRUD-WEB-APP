@@ -1,0 +1,232 @@
+git clone https://github.com/VenkyAnime/taskflow.git
+    cd taskflow
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+
+3.  **Run the development server:**
+    ```bash
+    ng serve
+    ```
+
+4.  **AccessThis looks like a sleek and modern task management application. Based on the screenshot of your **TaskFlow** dashboard, I've put together a comprehensive GitHub README that highlights the features, tech stack, and setup process.
+
+---
+
+# TaskFlow
+
+**TaskFlow** is a modern, responsive task management dashboard built with Angular. It provides users with a clean interface to organize, track, and manage their daily tasks efficiently, featuring real-time statistics and a dark-themed UI.
+
+## 🚀 Features
+
+*   **Dynamic Dashboard:** View high-level summaries of total, pending, and completed tasks with percentage progress indicators.
+*   **Task Management:** Create, filter, and sort tasks based on status and due dates.
+*   **Modern UI/UX:** A clean, sidebar-driven navigation with a focus on dark mode aesthetics.
+*   **Search Functionality:** Quickly find specific tasks by title using the integrated search bar.
+*   **Responsive Design:** Optimized for various screen sizes to ensure productivity on the go.
+
+## 🛠️ Tech Stack
+
+*   **Frontend:** Angular
+*   **Styling:** SCSS / Tailwind CSS
+*   **Icons:** Lucide Angular / FontAwesome
+*   **State Management:** RxJS
+
+## 📦 Installation
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/your-username/taskflow.git
+    cd taskflow
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+
+3.  **Run the development server:**
+    ```bash
+    ng serve
+    ```
+
+4.  **Access the app:**
+    Navigate to `http://localhost:4200/` in your browser.
+
+## 📸 Screenshots
+
+![TaskFlow Dashboard](https://your-image-link-here.com/dashboard.png)
+*The main dashboard view showing task statistics and the empty state management area.*
+
+## 🏗This looks like a sleek and modern task management application. Based on the screenshot of your **TaskFlow** dashboard, I've put together a comprehensive GitHub README that highlights the features, tech stack, and setup process.
+
+---
+
+# TaskFlow
+
+**TaskFlow** is a modern, responsive task management dashboard built with Angular. It provides users with a clean interface to organize, track, and manage their daily tasks efficiently, featuring real-time statistics and a dark-themed UI.
+
+## 🚀 Features
+
+*   **Dynamic Dashboard:** View high-level summaries of total, pending, and completed tasks with percentage progress indicators.
+*   **Task Management:** Create, filter, and sort tasks based on status and due dates.
+*   **Modern UI/UX:** A clean, sidebar-driven navigation with a focus on dark mode aesthetics.
+*   **Search Functionality:** Quickly find specific tasks by title using the integrated search bar.
+*   **Responsive Design:** Optimized for various screen sizes to ensure productivity on the go.
+
+## 🛠️ Tech Stack
+
+*   **Frontend:** Angular
+*   **Styling:** SCSS / Tailwind CSS
+*   **Icons:** Lucide Angular / FontAwesome
+*   **State Management:** RxJS
+
+## 📦 Installation
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/your-username/taskflow.git
+    cd taskflow
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+
+3.  **Run the development server:**
+    ```bash
+    ng serve
+    ```
+
+4.  **Access the app:**
+    Navigate to `http://localhost:4200/` in your browser.
+
+## 📸 Screenshots
+
+![TaskFlow Dashboard](https://your-image-link-here.com/dashboard.png)
+*The main dashboard view showing task statistics and the empty state management area.*
+
+## 🏗️ Future Enhancements
+
+*   [ ] Integration with a backend (Node.js/Firebase) for persistent storage.
+*   [ ] Drag-and-dropThis looks like a sleek and modern task management application. Based on the screenshot of your **TaskFlow** dashboard, I've put together a comprehensive GitHub README that highlights the features, tech stack, and setup process.
+
+---
+
+# TaskFlow
+
+**TaskFlow** is a modern, responsive task management dashboard built with Angular. It provides users with a clean interface to organize, track, and manage their daily tasks efficiently, featuring real-time statistics and a dark-themed UI.
+
+## 🚀 Features
+
+*   **Dynamic Dashboard:** View high-level summaries of total, pending, and completed tasks with percentage progress indicators.
+*   **Task Management:** Create, filter, and sort tasks based on status and due dates.
+*   **Modern UI/UX:** A clean, sidebar-driven navigation with a focus on dark mode aesthetics.
+*   **Search Functionality:** Quickly find specific tasks by title using the integrated search bar.
+*   **Responsive Design:** Optimized for various screen sizes to ensure productivity on the go.
+
+## 🛠️ Tech Stack
+
+*   **Frontend:** Angular
+*   **Styling:** SCSS / Tailwind CSS
+*   **Icons:** Lucide Angular / FontAwesome
+*   **State Management:** RxJS
+
+## 📦 Installation
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/your-username/taskflow.git
+    cd taskflow
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+
+3.  **Run the development server:**
+    ```bash
+    ng serve
+    ```
+
+4.  **Access the app:**
+    Navigate to `http://localhost:4200/` in your browser.
+
+## 📸 Screenshots
+
+![TaskFlow Dashboard](https://your-image-link-here.com/dashboard.png)
+*The main dashboard view showing task statistics and the empty state management area.*
+
+## 🏗️ Future Enhancements
+
+*   [ ] Integration with a backend (Node.js/Firebase) for persistent storage.
+*   [ ] Drag-and-drop task reordering.
+*   [ ] User authentication and profile management.
+*   [ ] Calendar view for deadline tracking.
+
+## 🤝 Contributing
+
+Contributions are welcome! FeelThis looks like a sleek and modern task management application. Based on the screenshot of your **TaskFlow** dashboard, I've put together a comprehensive GitHub README that highlights the features, tech stack, and setup process.
+
+---
+
+# TaskFlow
+
+**TaskFlow** is a modern, responsive task management dashboard built with Angular. It provides users with a clean interface to organize, track, and manage their daily tasks efficiently, featuring real-time statistics and a dark-themed UI.
+
+## 🚀 Features
+
+*   **Dynamic Dashboard:** View high-level summaries of total, pending, and completed tasks with percentage progress indicators.
+*   **Task Management:** Create, filter, and sort tasks based on status and due dates.
+*   **Modern UI/UX:** A clean, sidebar-driven navigation with a focus on dark mode aesthetics.
+*   **Search Functionality:** Quickly find specific tasks by title using the integrated search bar.
+*   **Responsive Design:** Optimized for various screen sizes to ensure productivity on the go.
+
+## 🛠️ Tech Stack
+
+*   **Frontend:** Angular
+*   **Styling:** SCSS / Tailwind CSS
+*   **Icons:** Lucide Angular / FontAwesome
+*   **State Management:** RxJS
+
+## 📦 Installation
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/your-username/taskflow.git
+    cd taskflow
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+
+3.  **Run the development server:**
+    ```bash
+    ng serve
+    ```
+
+4.  **Access the app:**
+    Navigate to `http://localhost:4200/` in your browser.
+
+
+## 🏗️ Future Enhancements
+
+*   [ ] Integration with a backend (Node.js/Firebase) for persistent storage.
+*   [ ] Drag-and-drop task reordering.
+*   [ ] User authentication and profile management.
+*   [ ] Calendar view for deadline tracking.
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to open an issue or submit a pull request if you have ideas to improve TaskFlow.
+
+---
+
+**Developed by [Venkatesh](https://github.com/VenkyAnime)**
